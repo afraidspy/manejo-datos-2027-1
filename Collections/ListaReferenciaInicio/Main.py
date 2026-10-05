@@ -2,10 +2,14 @@
 from ListasClass  import ListaClass
 estudiantes = ListaClass()
 
+#Diego <--- Inicio
 estudiantes.agregar("Diego")
+#Pedro, Diego,  --> Pedro ahora es la cabeza
 estudiantes.agregar("Pedro")
+#Mariana, Pedro, Diego
 estudiantes.agregar("Mariana")
 estudiantes.agregar("Saul")
+#Saul, Mariana, Pedro, Diego
 
 estudiantes.imprimir()
 estudiantes.eliminar("Mariana")

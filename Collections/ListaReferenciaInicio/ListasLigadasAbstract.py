@@ -5,7 +5,7 @@
  @version 1.0
 """
 from abc import ABC, abstractmethod
-
+#TDA
 class ListaLigadasAbstract:
     @abstractmethod
     def esta_vacia():
